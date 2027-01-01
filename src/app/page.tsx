@@ -12,7 +12,7 @@ export default function Home() {
           강민성
         </h1>
         <p className="mt-3 text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
-          안녕하세요! 바이브 코딩을 배우고 있는 사회 초년생입니다.
+          안녕하세요! 바이브 코딩을 배우며 반복되는 업무를 줄이는 도구를 만드는 강민성입니다. 요즘은 여러 AI가 역할을 나눠 협업하는 프로그램을 개발하고 있습니다.
         </p>
       </section>
     </main>
